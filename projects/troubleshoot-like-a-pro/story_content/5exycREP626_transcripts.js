@@ -1,5 +1,0 @@
-
-(function() {
-    const data = {"transcripts":[{"name":"captions","cues":[{"start":730,"text":"may I speak with Sarah Miller?"},{"start":2770,"text":"Hi Sarah,"},{"start":3640,"text":"this is Tom from the service desk."},{"start":5840,"text":"I'm calling regarding the ticket you submitted about"},{"start":8200,"text":"being unable to log in to your laptop."},{"start":10800,"text":"I understand your account appears to be locked,"},{"start":13120,"text":"and I'd be happy to help you resolve the issue."},{"start":15960,"text":"Before we begin,"},{"start":16840,"text":"I'll need to verify your identity according to company policy."},{"start":20440,"text":"Could you please confirm your employee ID"},{"start":22680,"text":"or another approved form of verification?"}]}]};
-    window.globalLoadJsAsset('story_content/5exycREP626_transcripts.js', JSON.stringify(data));
-})();
