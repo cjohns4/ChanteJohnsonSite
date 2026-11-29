@@ -128,6 +128,9 @@ Role-Based Training Website
 https://cjohns4.github.io/chante-healthcare-training/Welcome.html
 
 ---
+<img width="1283" height="2268" alt="image" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
+
+---
 
 ## Mastering File Collaboration: Teams & SharePoint Integration Essentials
 
