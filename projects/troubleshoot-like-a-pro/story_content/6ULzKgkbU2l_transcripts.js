@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":10,"text":"Hello,"},{"start":720,"text":"may I speak with Michael Torres?"},{"start":2890,"text":"Hi Michael,"},{"start":3680,"text":"this is Tom from the service desk."},{"start":5880,"text":"I'm calling regarding the network connectivity issue you reported."},{"start":9560,"text":"I understand you're unable to access internet resources from your workstation."},{"start":13920,"text":"I'd like to ask a few questions so we can identify"},{"start":16481,"text":"the cause and get you back online as quickly as possible."},{"start":20200,"text":"Before we begin,"},{"start":21200,"text":"can you confirm your employee ID?"}]}]};
+    window.globalLoadJsAsset('story_content/6ULzKgkbU2l_transcripts.js', JSON.stringify(data));
+})();
