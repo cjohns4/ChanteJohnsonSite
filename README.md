@@ -132,6 +132,10 @@ https://cjohns4.github.io/chante-healthcare-training/Welcome.html
 
 ---
 
+<img width="2493" height="2268" alt="image" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
+
+---
+
 ## Mastering File Collaboration: Teams & SharePoint Integration Essentials
 
 ### Overview
