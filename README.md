@@ -202,10 +202,6 @@ My technical background lets me understand the systems I teach, so my training i
 
 🔗 [View the Project](https://cjohns4.github.io/chante-healthcare-training/Welcome.html)
 
-<img width="1283" alt="Project screenshot" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
-
-<img width="2493" alt="Project screenshot" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
-
 ---
 
 ## Microeconomics in Motion
