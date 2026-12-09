@@ -78,53 +78,6 @@ My technical background lets me understand the systems I teach, so my training i
 
 ---
 
-## Microeconomics in Motion
-
-**Overview:** Created for Columbia College's ECON 294 course, this module explores market structures through real-world examples and responsive web design.
-
-**Goal:** Help students tell monopolistic competition and oligopoly apart and apply both to real-world examples.
-
-**Role:**
-- Instructional Design
-- Web Development
-
-**Tools:**
-- HTML
-- CSS
-- Bootstrap
-- GitHub Pages
-
-**Deliverable:** Weekly Course Module
-
-🔗 [View the Project](https://cjohns4.github.io/ECON-Module-Columbia/)
-
----
-
-## eVitals Navigator
-
-**Overview:** A sample role-based onboarding guide showing how training can support users of a vital records system, with learning paths for hospitals, nursing homes, funeral homes, coroner offices and health departments.
-
-**Goal:** Shorten onboarding time for new facility users and reduce data-entry and validation errors.
-
-**Role:**
-- Instructional Design
-- Web Development
-
-**Tools:**
-- HTML
-- CSS
-- GitHub Pages
-
-**Deliverable:** Role-Based Training Website
-
-🔗 [View the Project](https://cjohns4.github.io/chante-healthcare-training/Welcome.html)
-
-<img width="1283" alt="Project screenshot" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
-
-<img width="2493" alt="Project screenshot" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
-
----
-
 ## Troubleshoot Like a Pro: A Service Desk Simulation
 
 **Overview:** An interactive Articulate Storyline simulation that puts learners in the role of a Service Desk Analyst. Through branching scenarios, learners investigate account lockouts, connectivity issues and printing outages using a structured troubleshooting process.
@@ -188,6 +141,28 @@ My technical background lets me understand the systems I teach, so my training i
 
 ---
 
+## Get Help Faster: Writing an IT Support Ticket That Gets Resolved
+
+**Overview:** An interactive Articulate Rise course that teaches employees how to describe a technical problem clearly, set the right priority and try quick fixes before submitting a ticket. It includes a realistic scenario, a priority-sorting activity, a knowledge check and a downloadable job aid.
+
+**Goal:** Reduce vague or misrouted Level 1 tickets and cut back-and-forth between employees and the service desk.
+
+**Role:**
+- Instructional Design
+- Writing
+- Development
+
+**Tools:**
+- Articulate Rise 360
+- Microsoft Word
+- AI Image Generation
+
+**Deliverable:** Interactive eLearning + Job Aid
+
+🔗 [View the Course](https://cjohns4.github.io/ChanteJohnsonSite/content/index.html)
+
+---
+
 ## Mastering File Collaboration: Teams & SharePoint Integration Essentials
 
 **Overview:** An interactive Articulate Rise course that shows employees how Microsoft Teams and SharePoint work together, including where to store files, how to share and co-author documents and how to keep everyone on the latest version.
@@ -208,25 +183,50 @@ My technical background lets me understand the systems I teach, so my training i
 
 ---
 
-## Get Help Faster: Writing an IT Support Ticket That Gets Resolved
+## eVitals Navigator
 
-**Overview:** An interactive Articulate Rise course that teaches employees how to describe a technical problem clearly, set the right priority and try quick fixes before submitting a ticket. It includes a realistic scenario, a priority-sorting activity, a knowledge check and a downloadable job aid.
+**Overview:** A sample role-based onboarding guide showing how training can support users of a vital records system, with learning paths for hospitals, nursing homes, funeral homes, coroner offices and health departments.
 
-**Goal:** Reduce vague or misrouted Level 1 tickets and cut back-and-forth between employees and the service desk.
+**Goal:** Shorten onboarding time for new facility users and reduce data-entry and validation errors.
 
 **Role:**
 - Instructional Design
-- Writing
-- Development
+- Web Development
 
 **Tools:**
-- Articulate Rise 360
-- Microsoft Word
-- AI Image Generation
+- HTML
+- CSS
+- GitHub Pages
 
-**Deliverable:** Interactive eLearning + Job Aid
+**Deliverable:** Role-Based Training Website
 
-🔗 [View the Course](https://cjohns4.github.io/ChanteJohnsonSite/content/index.html)
+🔗 [View the Project](https://cjohns4.github.io/chante-healthcare-training/Welcome.html)
+
+<img width="1283" alt="Project screenshot" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
+
+<img width="2493" alt="Project screenshot" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
+
+---
+
+## Microeconomics in Motion
+
+**Overview:** Created for Columbia College's ECON 294 course, this module explores market structures through real-world examples and responsive web design.
+
+**Goal:** Help students tell monopolistic competition and oligopoly apart and apply both to real-world examples.
+
+**Role:**
+- Instructional Design
+- Web Development
+
+**Tools:**
+- HTML
+- CSS
+- Bootstrap
+- GitHub Pages
+
+**Deliverable:** Weekly Course Module
+
+🔗 [View the Project](https://cjohns4.github.io/ECON-Module-Columbia/)
 
 ---
 
