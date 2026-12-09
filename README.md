@@ -1,15 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
 # Chante' Johnson Portfolio
 
-## Instructional Designer | Learning Experience Designer | Technical Writer | IT Professional
+### Instructional Designer | Learning Experience Designer | Technical Writer | IT Professional
 
 Welcome to my professional portfolio.
 
-I specialize in designing engaging learning experiences that transform complex information into clear, practical, and accessible training. With more than 20 years of experience in Information Technology and 7+ years in instructional design, I create learning solutions that bridge the gap between technology and human understanding.
+I specialize in designing engaging learning experiences that turn complex information into clear, practical and accessible training. With more than 20 years of experience in Information Technology and 7+ years in instructional design, I create learning solutions that bridge the gap between technology and human understanding.
 
-### Portfolio Website
-🌐 https://cjohns4.github.io/ChanteJohnsonSite/
+🌐 **Portfolio Website:** [cjohns4.github.io/ChanteJohnsonSite](https://cjohns4.github.io/ChanteJohnsonSite/)
 
 ---
 
@@ -17,18 +14,18 @@ I specialize in designing engaging learning experiences that transform complex i
 
 Hello, I'm **Chante' Johnson**.
 
-I am an Instructional Designer and Learning Experience Designer with experience creating training solutions for government agencies, healthcare organizations, higher education, and enterprise environments.
+I am an Instructional Designer and Learning Experience Designer with experience creating training for government agencies, healthcare organizations, higher education and enterprise environments.
 
 Throughout my career, I have:
 
 - Trained more than 15,000 learners
 - Developed statewide Microsoft 365 training initiatives
 - Supported implementation and onboarding for vital records systems
-- Created eLearning, microlearning, instructor-led, and virtual training programs
-- Designed training materials, job aids, presentations, videos, and learning websites
-- Combined instructional design expertise with extensive technical knowledge gained through two decades in IT
+- Created eLearning, microlearning, instructor-led and virtual training programs
+- Designed training materials, job aids, presentations, videos and learning websites
+- Combined instructional design expertise with technical knowledge from two decades in IT
 
-My technical background allows me to understand the systems I teach, creating learning experiences that are accurate, practical, and immediately applicable in the workplace.
+My technical background lets me understand the systems I teach, so my training is accurate, practical and ready to use on the job.
 
 ---
 
@@ -46,6 +43,15 @@ My technical background allows me to understand the systems I teach, creating le
 - Storyboarding
 - Job Aid Development
 
+### eLearning Development
+- Articulate Rise 360
+- Articulate Storyline 360
+- PowerPoint
+- Canva
+- AI-Assisted Content Creation
+- Interactive Learning Experiences
+- Multimedia Development
+
 ### Technical Skills
 - HTML
 - CSS
@@ -57,14 +63,6 @@ My technical background allows me to understand the systems I teach, creating le
 - Learning Management Systems (LMS)
 - Technical Troubleshooting
 - Accessibility Best Practices
-
-### eLearning Development
-- Articulate Rise 360
-- PowerPoint
-- Canva
-- AI-Assisted Content Creation
-- Interactive Learning Experiences
-- Multimedia Development
 
 ### Technical Writing
 - User Guides
@@ -82,210 +80,249 @@ My technical background allows me to understand the systems I teach, creating le
 
 ## Microeconomics in Motion
 
-### Overview
-Created for Columbia College's ECON 294 course, this learning module explores market structures through real-world examples and responsive web design.
+**Overview:** Created for Columbia College's ECON 294 course, this module explores market structures through real-world examples and responsive web design.
 
-### Goal
-Help students differentiate monopolistic competition and oligopoly while applying concepts to real-world situations.
+**Goal:** Help students tell monopolistic competition and oligopoly apart and apply both to real-world examples.
 
-### Role
-Instructional Design, Web Development
+**Role:**
+- Instructional Design
+- Web Development
 
-### Tools
+**Tools:**
 - HTML
 - CSS
 - Bootstrap
 - GitHub Pages
 
-### Deliverable
-Weekly Course Module
+**Deliverable:** Weekly Course Module
 
-🔗 Project:
-https://cjohns4.github.io/ECON-Module-Columbia/
+🔗 [View the Project](https://cjohns4.github.io/ECON-Module-Columbia/)
 
 ---
 
-## eVitals Navigator Sample Project
+## eVitals Navigator
 
-### Overview
-A role-based healthcare onboarding experience designed to demonstrate how training can support users of a vital records system.
+**Overview:** A sample role-based onboarding guide showing how training can support users of a vital records system, with learning paths for hospitals, nursing homes, funeral homes, coroner offices and health departments.
 
-### Goal
-Reduce onboarding time and data-entry errors for healthcare organizations and government agencies.
+**Goal:** Shorten onboarding time for new facility users and reduce data-entry and validation errors.
 
-### Role
-Instructional Design, Web Development
+**Role:**
+- Instructional Design
+- Web Development
 
-### Tools
+**Tools:**
 - HTML
 - CSS
 - GitHub Pages
 
-### Deliverable
-Role-Based Training Website
+**Deliverable:** Role-Based Training Website
 
-🔗 Project:
-https://cjohns4.github.io/chante-healthcare-training/Welcome.html
+🔗 [View the Project](https://cjohns4.github.io/chante-healthcare-training/Welcome.html)
+
+<img width="1283" alt="Project screenshot" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
+
+<img width="2493" alt="Project screenshot" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
 
 ---
-<img width="1283" height="2268" alt="image" src="https://github.com/user-attachments/assets/3673d485-c84f-483a-ad62-60d11f6c93cd" />
+
+## Troubleshoot Like a Pro: A Service Desk Simulation
+
+**Overview:** An interactive Articulate Storyline simulation that puts learners in the role of a Service Desk Analyst. Through branching scenarios, learners investigate account lockouts, connectivity issues and printing outages using a structured troubleshooting process.
+
+**Goal:** Strengthen troubleshooting, critical thinking and customer support skills through realistic, decision-based practice.
+
+**Role:**
+- Instructional Design
+- Writing
+- Development
+
+**Tools:**
+- Articulate Storyline 360
+- AI Voice Narration
+
+**Deliverable:** Interactive Simulation
+
+🔗 [Launch the Simulation](https://cjohns4.github.io/ChanteJohnsonSite/projects/troubleshoot-like-a-pro/story.html)
 
 ---
 
-<img width="2493" height="2268" alt="image" src="https://github.com/user-attachments/assets/3da44453-59a8-46da-a2ef-9ecaad37e1fb" />
+## Think Before You Click: A Cybersecurity Awareness Simulation
+
+**Overview:** An interactive Articulate Storyline simulation where learners evaluate suspicious emails before acting. Learners spot phishing signs such as spoofed sender addresses, urgent requests, suspicious links and unexpected attachments.
+
+**Goal:** Help employees recognize phishing attempts, avoid social engineering attacks and protect organizational data.
+
+**Role:**
+- Instructional Design
+- Writing
+- Development
+
+**Tools:**
+- Articulate Storyline 360
+- AI Voice Narration
+- AI Image Generation
+
+**Deliverable:** Interactive Cybersecurity Simulation
+
+🔗 [Launch the Simulation](https://cjohns4.github.io/ChanteJohnsonSite/projects/think-before-you-click/story.html)
+
+---
+
+## Protecting Patient Privacy: When Someone Asks for Another Person's Information
+
+**Overview:** A scenario-based Articulate Rise course that puts learners at the front desk when a patient asks for personal health information about someone else without authorization. Learners choose how to respond, see the consequences of each decision and practice verifying identity and authorization while keeping the conversation calm and respectful.
+
+**Goal:** Help front desk staff recognize unauthorized requests for protected health information and respond in line with HIPAA, without disclosing data or damaging the patient relationship.
+
+**Role:**
+- Instructional Design
+- Writing
+- Development
+
+**Tools:**
+- Articulate Rise 360
+
+**Deliverable:** Scenario-Based eLearning
+
+🔗 [View the Course](https://cjohns4.github.io/ChanteJohnsonSite/projects/patient-privacy-course/index.html)
 
 ---
 
 ## Mastering File Collaboration: Teams & SharePoint Integration Essentials
 
-### Overview
-An interactive Articulate Rise course that shows employees how Microsoft Teams and SharePoint work together, including where to store files, how to share and co-author documents, and how to keep everyone working from the latest version.
+**Overview:** An interactive Articulate Rise course that shows employees how Microsoft Teams and SharePoint work together, including where to store files, how to share and co-author documents and how to keep everyone on the latest version.
 
-### Goal
-Reduce duplicate files, version confusion and sharing errors by building confident, consistent collaboration habits.
+**Goal:** Reduce duplicate files, version confusion and sharing errors by building consistent collaboration habits.
 
-### Role
-Instructional Design, Writing, Development
+**Role:**
+- Instructional Design
+- Writing
+- Development
 
-### Tools
+**Tools:**
 - Articulate Rise 360
 
-### Deliverable
-Interactive eLearning
+**Deliverable:** Interactive eLearning
 
-🔗 Project:
-https://cjohns4.github.io/ChanteJohnsonSite/SharePoint/index.html
+🔗 [View the Course](https://cjohns4.github.io/ChanteJohnsonSite/SharePoint/index.html)
 
- --- 
+---
 
 ## Get Help Faster: Writing an IT Support Ticket That Gets Resolved
 
-### Overview
-An interactive Articulate Rise course designed to help employees submit better support tickets by clearly communicating technical issues.
+**Overview:** An interactive Articulate Rise course that teaches employees how to describe a technical problem clearly, set the right priority and try quick fixes before submitting a ticket. It includes a realistic scenario, a priority-sorting activity, a knowledge check and a downloadable job aid.
 
-### Goal
-Reduce vague or improperly routed Level 1 support tickets.
+**Goal:** Reduce vague or misrouted Level 1 tickets and cut back-and-forth between employees and the service desk.
 
-### Role
-Instructional Design
-Learning Development
-Technical Writing
+**Role:**
+- Instructional Design
+- Writing
+- Development
 
-### Tools
+**Tools:**
 - Articulate Rise 360
 - Microsoft Word
 - AI Image Generation
 
-### Deliverable
-Interactive eLearning Course
-Downloadable Job Aid
+**Deliverable:** Interactive eLearning + Job Aid
 
-🔗 Course:
-https://cjohns4.github.io/ChanteJohnsonSite/content/index.html
+🔗 [View the Course](https://cjohns4.github.io/ChanteJohnsonSite/content/index.html)
 
 ---
 
 ## Cable & FiOS Network Overview
 
-### Overview
-An interactive guide introducing learners to cable and fiber optic network infrastructure, home internet connectivity, and troubleshooting basics.
+**Overview:** An interactive guide that explains how cable and fiber networks work, from core infrastructure to in-home connectivity.
 
-### Goal
-Help non-technical audiences understand network fundamentals and communicate technical issues more effectively.
+**Goal:** Help non-technical learners understand their network so they can describe issues and troubleshoot with confidence.
 
-### Role
-Instructional Design
-Technical Writing
+**Role:**
+- Instructional Design
+- Writing
 
-### Tools
+**Tools:**
 - Articulate Rise 360
 
-### Deliverable
-Interactive Learning Guide
+**Deliverable:** Interactive Guide
+
+🔗 [View the PDF](https://cjohns4.github.io/ChanteJohnsonSite/cable-fi-os-network-overview-BaRx0W13.pdf)
 
 ---
 
 ## Cybersecurity & HIPAA in the Workplace
 
-### Overview
-A concise microlearning experience focused on everyday security habits and HIPAA compliance.
+**Overview:** A microlearning module that builds everyday habits for protecting sensitive data, with interactive lessons, real-world scenarios and quick knowledge checks.
 
-### Goal
-Turn compliance requirements into practical workplace behaviors.
+**Goal:** Turn HIPAA requirements into everyday habits that lower the risk of privacy incidents.
 
-### Role
-Instructional Design
-Technical Writing
+**Role:**
+- Instructional Design
+- Writing
 
-### Tools
+**Tools:**
 - Articulate Rise 360
 
-### Deliverable
-Microlearning Module
+**Deliverable:** Microlearning Module
+
+🔗 [View the PDF](https://cjohns4.github.io/ChanteJohnsonSite/cybersecurity.pdf)
 
 ---
 
 ## Using Purchasing Power to Promote Health Equity
 
-### Overview
-A presentation exploring how procurement practices can advance community health outcomes and equity initiatives.
+**Overview:** A presentation on how procurement policies can serve as strategic tools for community well-being, using clear language, visual storytelling and accessibility best practices.
 
-### Goal
-Help public sector leaders understand procurement as a strategic tool for positive community impact.
+**Goal:** Help public sector leaders see procurement as a practical lever for community well-being.
 
-### Role
-Content Design
-Visual Design
+**Role:**
+- Content Design
+- Visual Design
 
-### Tools
+**Tools:**
 - Microsoft PowerPoint
 
-### Deliverable
-Presentation Deck
+**Deliverable:** Presentation Deck
+
+🔗 [View the Presentation](https://cjohns4.github.io/ChanteJohnsonSite/Delegation%20of%20Procurement%20Authority.pdf)
 
 ---
 
 ## Public Speaking
 
-### Overview
-A presentation focused on developing confidence, managing speaking anxiety, and building audience engagement skills.
+**Overview:** A presentation with practical strategies for speaking clearly, managing performance anxiety and connecting with an audience.
 
-### Goal
-Help learners communicate clearly and confidently in professional settings.
+**Goal:** Help learners manage speaking anxiety and present with clarity and confidence.
 
-### Role
-Content Design
-Visual Design
+**Role:**
+- Content Design
+- Visual Design
 
-### Tools
+**Tools:**
 - Microsoft PowerPoint
 
-### Deliverable
-9-Slide Presentation
+**Deliverable:** 9-Slide Presentation
+
+🔗 [View the Presentation](https://cjohns4.github.io/ChanteJohnsonSite/YourThoughtsandFeelings.pdf)
 
 ---
 
-## Video Project: How to Shut Off Your Water Valve
+## How to Shut Off Your Water Valve
 
-### Overview
-An instructional video demonstrating how homeowners can quickly locate and shut off their main water valve during emergencies.
+**Overview:** A short instructional video that walks viewers through how to locate and safely turn off their home's main water valve.
 
-### Goal
-Provide practical guidance that can prevent property damage during plumbing incidents.
+**Goal:** Help anyone find and shut off their main water valve in minutes during a leak.
 
-### Role
-- Script Writing
+**Role:**
+- Scripting
 - Narration
 - Video Production
 
-### Tools
+**Tools:**
 - Canva
 
-### Deliverable
-Instructional Video
+**Deliverable:** Instructional Video
 
-📺 Watch:
-https://www.youtube.com/watch?v=4eWzxcPQTHk
+📺 [Watch the Video](https://www.youtube.com/watch?v=4eWzxcPQTHk)
 
 ---
 
@@ -293,7 +330,7 @@ https://www.youtube.com/watch?v=4eWzxcPQTHk
 
 ## Chante's Hotspot
 
-My blog explores:
+Reflections on digital literacy, accessibility and the human-centered craft of designing for real-world learners. Topics include:
 
 - Digital Literacy
 - Accessibility
@@ -302,8 +339,7 @@ My blog explores:
 - Human-Centered Education
 - Professional Development
 
-📝 Blog:
-https://chanteshotspot.blogspot.com/
+📝 [Read the Blog](https://chanteshotspot.blogspot.com/)
 
 ---
 
@@ -317,11 +353,9 @@ https://chanteshotspot.blogspot.com/
 
 # Let's Connect
 
-### LinkedIn
-https://www.linkedin.com/in/chante-johnson-140171309/
+💼 [LinkedIn](https://www.linkedin.com/in/chante-johnson-140171309/)
 
-### Portfolio Website
-https://cjohns4.github.io/ChanteJohnsonSite/
+🌐 [Portfolio Website](https://cjohns4.github.io/ChanteJohnsonSite/)
 
 ---
 
@@ -329,7 +363,7 @@ https://cjohns4.github.io/ChanteJohnsonSite/
 
 Technology is most effective when people understand how to use it confidently.
 
-My work combines instructional design, technical expertise, creativity, accessibility, and human-centered learning principles to help learners succeed in real-world environments.
+My work combines instructional design, technical expertise, creativity, accessibility and human-centered learning to help learners succeed in real-world environments.
 
 ---
 
