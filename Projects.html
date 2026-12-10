@@ -452,7 +452,24 @@ iframe {
     margin: 0 auto;
   }
 }
+/* Mobile interactive PDF viewer */
+.pdf-mobile-viewer {
+  display: none;
+}
 
+@media screen and (max-width: 768px) {
+  iframe.pdf-desktop {
+    display: none !important;
+  }
+
+  iframe.pdf-mobile-viewer {
+    display: block !important;
+    width: 100%;
+    height: 75vh;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+}
 </style>
 </head>
 <body>
@@ -906,10 +923,11 @@ Whether you're facilitating a meeting or commanding a stage, this guide is desig
   title="Public Speaking Presentation">
 </iframe>
 
-<img
-  class="pdf-mobile"
-  src="PublicSpeaking-preview.jpg"
-  alt="Preview of Public Speaking presentation">
+<iframe
+  class="pdf-mobile-viewer"
+  src="pdfjs/web/viewer.html?file=../../YourThoughtsandFeelings.pdf#zoom=page-width"
+  title="Public Speaking Mobile Preview">
+</iframe>
     <a href="YourThoughtsandFeelings.pdf" target="_blank" style="
       display: inline-block;
       background: #880E4F;
